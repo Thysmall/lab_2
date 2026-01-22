@@ -10,6 +10,8 @@ initial: str = input("Input: ")
 length: int = len(initial)
 looper: int = length
 final: str = ""
-# todo: add loop to go backwards through message
+while looper > 0:
+    final = final + initial[looper -1]
+    looper -= 1
 print(f"Initial input: {initial} \nOutput: {final}")
 print(f"There are {length} characters in your message")

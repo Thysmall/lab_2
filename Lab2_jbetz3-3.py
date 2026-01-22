@@ -4,3 +4,12 @@
     Purpose: Reverse an input string.
     Date: 1/22/2026
 """
+
+print("Input a message and you will get it reversed back.")
+initial: str = input("Input: ")
+length: int = len(initial)
+looper: int = length
+final: str = ""
+# todo: add loop to go backwards through message
+print(f"Initial input: {initial} \nOutput: {final}")
+print(f"There are {length} characters in your message")
